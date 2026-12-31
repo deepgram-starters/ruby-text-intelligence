@@ -9,8 +9,8 @@ GEM
       base64
     logger (1.7.0)
     mustermann (3.1.1)
-    nio4r (2.7.5)
-    puma (7.2.1)
+    nio4r (2.8.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -44,7 +44,7 @@ DEPENDENCIES
   dotenv (= 3.1.7)
   json (= 2.19.9)
   jwt (= 2.10.3)
-  puma (= 7.2.1)
+  puma (= 7.2.3)
   rackup
   sinatra (= 4.2.0)
   sinatra-cross_origin (= 0.4.0)
